@@ -1,0 +1,147 @@
+.wrap.persel-admin-wrap {
+	max-width: 676px;
+	margin: clamp(24px, 6vh, 68px) auto;
+	padding-inline: 20px;
+	color: #202b42;
+}
+.persel-settings {
+	background: white;
+	border: 1px solid #d5d9e0;
+	border-radius: 12px;
+	box-shadow: 0 3px 8px #16244308, 0 1px 2px #16244308;
+}
+.persel-settings header, .persel-settings h1, .persel-settings strong,
+.persel-settings dt, .persel-actions, .persel-error p {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.persel-settings header {
+	justify-content: space-between;
+	flex-wrap: wrap;
+	padding: 23px 32px;
+	border-bottom: 1px solid #e6e9ee;
+}
+.wrap .persel-settings h1 {
+	color: #25345f;
+	font-size: 24px;
+	letter-spacing: -.8px;
+	font-weight: 650;
+	padding: 0;
+}
+.persel-settings strong {
+	gap: 6px;
+	border-radius: 20px;
+	background: #f0f2f6;
+	color: #495569;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 5px 11px;
+}
+.persel-settings .persel-connected { background: #e6f6ed; color: #11633f; }
+.persel-settings .persel-warning { background: #fff1d7; color: #854500; }
+.persel-settings .dashicons { width: 18px; height: 18px; font-size: 18px; flex: none; }
+.persel-settings .dashicons::before { display: block; line-height: 1; }
+.persel-details { padding: 29px 32px 0; }
+.persel-details h2 {
+	font-size: 23px;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: -.55px;
+	margin: 0 0 8px;
+	color: #17233c;
+}
+.persel-details > p {
+	margin: 0;
+	color: #505d70;
+	font-size: 15px;
+	line-height: 1.55;
+	max-width: 58ch;
+}
+.persel-details dl {
+	background: #f5f7fa;
+	border-radius: 7px;
+	display: grid;
+	grid-template-columns: minmax(142px, 30%) minmax(0, 1fr);
+	margin: 23px 0 0;
+	padding: 2px 18px;
+	font-size: 14px;
+	line-height: 21px;
+	overflow-wrap: anywhere;
+}
+.persel-details dt, .persel-details dd { margin: 0; padding-block: 13px; }
+.persel-details dt { color: #526078; padding-inline-end: 10px; }
+.persel-details dd { font-weight: 500; }
+.persel-details dl > :nth-child(n+3) { border-top: 1px solid #dfe4ec; }
+.persel-actions { padding: 26px 32px 30px; flex-wrap: wrap; }
+.persel-actions form { margin: 0; }
+.persel-actions form + form { margin-inline-start: auto; }
+.persel-settings .persel-actions .button, .persel-actions .button-link-delete {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 9px;
+	min-height: 40px;
+	margin: 0;
+	padding: 8px 16px;
+	border-radius: 6px;
+	border: 1px solid #bdc5d2;
+	color: #25345f;
+	background: #fff;
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 20px;
+	text-decoration: none;
+	box-shadow: none;
+}
+.persel-settings .persel-actions .button:hover { background: #f1f4fa; border-color: #687694; }
+.persel-settings .persel-actions .button-primary { background: #25345f; color: #fff; border-color: #25345f; }
+.persel-settings .persel-actions .button-primary:hover { background: #16254a; border-color: #16254a; }
+.persel-actions svg { display: block; flex: none; }
+.persel-settings .persel-actions .button-link-delete {
+	border: 0;
+	background: transparent;
+	color: #9c3938;
+	padding-inline: 6px;
+}
+.persel-actions .button-link-delete:hover { text-decoration: underline; }
+.persel-settings :is(button,a):focus-visible { outline: 2px solid #2271b1; outline-offset: 3px; }
+.persel-admin-wrap .notice { margin: 0 0 22px; }
+.persel-admin-wrap .persel-error {
+	border: 1px solid #ebc7bd;
+	border-radius: 6px;
+	background: #fff6f1;
+	color: #853b28;
+	box-shadow: none;
+	padding: 12px 40px 12px 14px;
+}
+.persel-error p { padding: 0; margin: 0; font-size: 14px; }
+.persel-error .notice-dismiss { top: 50%; transform: translateY(-50%); }
+@media (max-width: 600px) {
+	.wrap.persel-admin-wrap { margin: 16px 10px 24px 0; padding: 0; }
+	.persel-settings header { padding: 18px; }
+	.wrap .persel-settings h1 { font-size: 21px; gap: 8px; }
+	.persel-settings h1 img { width: 31px; height: 31px; }
+	.persel-settings strong { font-size: 12px; padding: 4px 8px; }
+	.persel-details { padding: 22px 18px 0; }
+	.persel-details h2 { font-size: 21px; }
+	.persel-details dl { grid-template-columns: minmax(0,1fr); margin-top: 18px; padding-inline: 14px; }
+	.persel-details dt { padding: 10px 0 3px; font-size: 13px; gap: 7px; }
+	.persel-details dd { padding: 0 0 10px 25px; }
+	.persel-details dl dd:nth-child(n+3) { border: 0; }
+	.persel-actions { padding: 20px 18px; flex-direction: column; align-items: stretch; }
+	.persel-actions form + form { margin: 0; }
+	.persel-settings .persel-actions :is(.button,.button-link-delete) { width: 100%; min-height: 44px; }
+}
+.persel-actions button[aria-busy="true"]::before {
+	content: "";
+	width: 12px;
+	height: 12px;
+	border: 2px solid currentColor;
+	border-inline-end-color: transparent;
+	border-radius: 100%;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.persel-actions button[aria-busy="true"]::before { animation: persel-turn .8s linear infinite; }
+}
+@keyframes persel-turn { to { transform: rotate(360deg); } }
